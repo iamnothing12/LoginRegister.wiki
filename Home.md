@@ -9,8 +9,10 @@
 #### What
 ###### Risk Assessment Diagram
 <img src ="https://i.imgur.com/nNUnXPl.jpg" width="auto" height="auto" />
+
 #### When
 During the weekly team meeting any potential risk(s) identified will be brought up to discussion.
+
 #### How
 Any potential risk(s) identified by the team member will need to inform the rest of the team members via the team's Discord group chat.
 
