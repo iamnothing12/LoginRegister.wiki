@@ -1,18 +1,15 @@
 ## Risk Management
-#### Risk management projects the thought process of how we identify any potential risk, prioritize risks and how we deal with those risks.
+
 ---
 ### The Process
-
+Risk management projects the thought process of how we identify any potential risk, prioritize risks and how we deal with those risks.
 
 #### Who   
  Team members, relevant module members and clients will be informed if there is/are any potential risk(s). Both the ```ticket``` and ```wiki``` manager will be informed for any creation of tickets and logging of risks.
 #### What
-###### Risk Assessment Diagram
-<img src ="https://i.imgur.com/nNUnXPl.jpg" width="auto" height="auto" />
-
+Any risk(s), potential risk(s) will follow the flow of the Risk Assessment Diagram.
 #### When
 During the weekly team meeting any potential risk(s) identified will be brought up to discussion.
-
 #### How
 Any potential risk(s) identified by the team member will need to inform the rest of the team members via the team's Discord group chat.
 
@@ -43,7 +40,8 @@ The structure of the Risk Table Guideline is as follows.
 
 
 ---
-
+###### Risk Assessment Diagram
+<img src ="https://i.imgur.com/nNUnXPl.jpg" width="auto" height="auto" />
 
 
 ### Risk Impact guideline
